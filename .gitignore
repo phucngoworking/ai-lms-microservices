@@ -1,8 +1,21 @@
-# Maven
+# ==== Build outputs ====
 target/
-!.mvn/wrapper/maven-wrapper.jar
-# IDE
+**/target/
+
+# ==== IDE ====
 .idea/
-*.iml
-# OS
+**/*.iml
+
+# ==== OS ====
 .DS_Store
+
+# ==== Env files (ignore everywhere) ====
+.env*
+**/.env*
+!.env.example
+!**/.env.example
+
+# ==== Logs / temp ====
+logs/
+**/logs/
+*.log
