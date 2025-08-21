@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: auth-service
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+#  jpa:
+#    hibernate:
+#      ddl-auto: update   # dev: update; prod: validate
+#    properties:
+#      hibernate.jdbc.time_zone: UTC
+
+management:
+  endpoints.web.exposure.include: health,info
+
+auth:
+  jwt:
+    issuer: ${AUTH_JWT_ISSUER}
+    accessTtlMin: ${AUTH_JWT_ACCESS_TTL_MIN}
+    refreshTtlDay: ${AUTH_JWT_REFRESH_TTL_DAY}
+    keyId: ${AUTH_JWT_KEY_ID}
+    privatePemPath: ${AUTH_JWT_PRIVATE_PEM_PATH}
+    publicPemPath: ${AUTH_JWT_PUBLIC_PEM_PATH}
